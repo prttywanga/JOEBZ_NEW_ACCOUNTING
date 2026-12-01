@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="PFRS Books — a lightweight, browser-based accounting ledger.">
+  <title>Joebz Computer Sales and Services</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">P</div>
+        <div><strong>JOEBZ</strong><small>PHILIPPINE ACCOUNTING</small></div>
+      </div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="mainNav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span>▦</span>Dashboard</button>
+        <button class="nav-item" data-page="businesses"><span>▣</span>Businesses</button>
+        <button class="nav-item" data-page="chart"><span>▤</span>Chart of Accounts</button>
+        <button class="nav-item" data-page="journals"><span>✎</span>Journal Entries</button>
+        <button class="nav-item" data-page="parties"><span>♙</span>Parties</button>
+        <div class="nav-divider"></div>
+        <div class="nav-caption">ACCOUNTING</div>
+        <button class="nav-item" data-page="journalbook"><span>▥</span>Journal Book</button>
+        <button class="nav-item" data-page="ledger"><span>▤</span>General Ledger</button>
+        <button class="nav-item" data-page="statements"><span>▧</span>Financial Statements</button>
+        <button class="nav-item" data-page="reports"><span>▩</span>Reports</button>
+        <div class="nav-divider"></div>
+        <div class="nav-caption">OPERATIONS</div>
+        <button class="nav-item" data-page="inventory"><span>▦</span>Inventory</button>
+        <button class="nav-item" data-page="sales"><span>↗</span>Sales & Receivables</button>
+        <button class="nav-item" data-page="purchases"><span>↙</span>Purchases & Payables</button>
+        <button class="nav-item" data-page="expenses"><span>₱</span>Expenses</button>
+        <button class="nav-item" data-page="payroll"><span>▣</span>Payroll</button>
+      </nav>
+      <div class="sidebar-foot"><span class="status-dot"></span> Local workspace <small>Data stays in this browser</small></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">JOEBZ<span>/</span> <strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="local-pill"><i></i> Offline-ready</span>
+          <button class="btn btn-light btn-sm" id="exportBackup">Export backup</button>
+        </div>
+      </header>
+      <section id="pageContent" class="page-content" aria-live="polite"></section>
+      <footer class="footer">JOEBZ-compliant accounting workspace <span>·</span> Independent GitHub Pages edition</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <input type="file" id="restoreFile" accept="application/json" hidden>
+  <script src="./js.script.js"></script>
+</body>
+</html>
